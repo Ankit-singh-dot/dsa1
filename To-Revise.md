@@ -14,3 +14,4 @@ Check these off as you review them!
 - [ ] **Longest Valid Parentheses** (LeetCode - Unknown) | [View Solution](./LeetCode/Unknown/Longest%20Valid%20Parentheses)
 - [ ] **Remove Duplicates from Sorted Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array)
 - [ ] **Replace Elements with Greatest Element on Right Side** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Replace%20Elements%20with%20Greatest%20Element%20on%20Right%20Side)
+- [ ] **Find Pivot Index** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Find%20Pivot%20Index)
