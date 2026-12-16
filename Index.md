@@ -70,4 +70,5 @@ All solved problems organized by pattern/category.
 - [4Sum](./LeetCode/Medium/4Sum) - *Medium*
 
 ## Arrays & Hashing
+- [Best Time to Buy and Sell Stock](./LeetCode/Easy/Best%20Time%20to%20Buy%20and%20Sell%20Stock) - *Easy*
 - [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) - *Easy*
