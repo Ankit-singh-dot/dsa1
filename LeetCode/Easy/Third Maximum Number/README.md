@@ -8,8 +8,18 @@
 | **Solved On** | December 16, 2026 |
 | **Tags** | Array, Sorting |
 | **Link** | [View Problem](https://leetcode.com/problems/third-maximum-number/) |
-| **Runtime** | 6 ms |
-| **Memory** | 14.3 MB |
+| **Runtime** | 7 ms |
+| **Memory** | 14.6 MB |
+
+## Approach
+
+   priority_queue<int> pq(s.begin(), s.end());
+        if(pq.size() < 3){
+            return pq.top() ;
+        }
+        pq.pop();
+        pq.pop();
+        return pq.top() 
 
 ## Problem Description
 
