@@ -5,15 +5,16 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
 | **Language** | cpp |
-| **Solved On** | August 9, 2026 |
+| **Solved On** | December 16, 2026 |
 | **Tags** | Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm |
 | **Link** | [View Problem](https://leetcode.com/problems/majority-element/) |
 | **Runtime** | 0 ms |
-| **Memory** | 28.2 MB |
+| **Memory** | 42.1 MB |
 
 ## Approach
 
-ergqwrg
+Boyer-Moore Voting Algorithm 
+candidate and count khelo 
 
 ## Problem Description
 
@@ -22,7 +23,7 @@ ergqwrg
 <p>The majority element is the element that appears more than <code>⌊n / 2⌋</code> times. You may assume that the majority element always exists in the array.</p>
 
 <p>&nbsp;</p>
-<p><strong class="example">Example 1:</strong></p>
+<p><span class="float-right -my-0.5 ml-2 inline-flex select-none items-center" data-example-lang-controls=""><span role="group" class="inline-flex h-6 items-center rounded-sd-md bg-sd-muted p-0.5" data-example-lang-toggle=""><button type="button" aria-pressed="true" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-sd-border bg-sd-background text-sd-foreground">Original</button><button type="button" aria-pressed="false" class="h-5 max-w-[10rem] truncate whitespace-nowrap rounded-sd-sm border px-2 text-xs font-normal leading-none border-transparent text-sd-muted-foreground hover:text-sd-foreground">C++</button></span></span><strong class="example">Example 1:</strong></p>
 <pre><strong>Input:</strong> nums = [3,2,3]
 <strong>Output:</strong> 3
 </pre><p><strong class="example">Example 2:</strong></p>
@@ -42,7 +43,7 @@ ergqwrg
 <p>&nbsp;</p>
 <strong>Follow-up:</strong> Could you solve the problem in linear time and in <code>O(1)</code> space?
 
-## 🏆 Top Community Optimal Approach
+##  Top Community Optimal Approach
 
 <details>
 <summary>Click to expand</summary>
