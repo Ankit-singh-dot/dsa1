@@ -1,12 +1,13 @@
 class Solution {
 public:
     int thirdMax(vector<int>& nums) {
-        set<int> s(nums.begin() , nums.end()) ;
-        if(s.size() <  3){
-            return *s.rbegin();
+        set<int> s(nums.begin() , nums.end());
+        priority_queue<int> pq(s.begin(), s.end());
+        if(pq.size() < 3){
+            return pq.top() ;
         }
-        auto it = s.rbegin();
-        advance(it,2);
-        return *it ;
+        pq.pop();
+        pq.pop();
+        return pq.top() ;
     }
 };
