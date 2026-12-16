@@ -68,3 +68,6 @@ All solved problems organized by pattern/category.
 
 ## Sliding Window
 - [4Sum](./LeetCode/Medium/4Sum) - *Medium*
+
+## Arrays & Hashing
+- [Remove Duplicates from Sorted Array](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array) - *Easy*
