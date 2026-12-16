@@ -12,3 +12,4 @@ Check these off as you review them!
 - [ ] **4sum** (LeetCode - Unknown) | [View Solution](./LeetCode/Unknown/4sum)
 - [ ] **4Sum** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/4Sum)
 - [ ] **Longest Valid Parentheses** (LeetCode - Unknown) | [View Solution](./LeetCode/Unknown/Longest%20Valid%20Parentheses)
+- [ ] **Remove Duplicates from Sorted Array** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Remove%20Duplicates%20from%20Sorted%20Array)
