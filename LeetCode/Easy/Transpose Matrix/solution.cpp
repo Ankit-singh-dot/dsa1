@@ -1,14 +1,20 @@
 class Solution {
 public:
     vector<vector<int>> transpose(vector<vector<int>>& matrix) {
-        int rows  = matrix.size();
-        int column = matrix[0].size();
-         vector<vector<int>> ans(column, vector<int>(rows));
-        for(int i = 0 ; i < rows ; i++){
-            for(int j = 0 ; j< column ; j ++){
- ans[j][i] = matrix[i][j];
+
+        int n = matrix.size();
+        int m = matrix[0].size();
+
+        vector<vector<int>> result(m, vector<int>(n));
+
+        for(int i = 0; i < n; i++) {
+            for(int j = 0; j < m; j++) {
+
+                result[j][i] = matrix[i][j];
+
             }
         }
-        return ans ;
+
+        return result;
     }
 };
