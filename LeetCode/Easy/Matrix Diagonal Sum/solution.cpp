@@ -1,16 +1,15 @@
 class Solution {
 public:
     int diagonalSum(vector<vector<int>>& mat) {
-        int rows = mat.size();
-        int column = mat[0].size();
-        int sum = 0;
-        for(int i = 0 ; i < rows ; i++){
-                sum += mat[i][i];
-                sum += mat[i][column - 1 - i];
+        int sum = 0 ; 
+        int n = mat.size();
+        for(int i = 0 ; i < n ; i++){
+            sum += mat[i][i];
+            sum += mat[i][n-i-1];
         }
-        if(rows % 2 == 1) {
-            sum -= mat[rows / 2][column / 2];
+        if(n%2 != 0){
+            sum -= mat[n/2][n/2];
         }
-        return sum;
+        return sum ;
     }
 };
