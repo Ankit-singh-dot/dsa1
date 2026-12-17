@@ -5,11 +5,16 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
 | **Language** | cpp |
-| **Solved On** | October 7, 2026 |
+| **Solved On** | December 17, 2026 |
 | **Tags** | Array, Matrix |
 | **Link** | [View Problem](https://leetcode.com/problems/matrix-diagonal-sum/) |
 | **Runtime** | 0 ms |
-| **Memory** | 14.9 MB |
+| **Memory** | 14.8 MB |
+
+## Approach
+
+     sum += mat[i][n-i-1]; right side se element ko add krne ke liye ! 
+sum -= mat[n/2][n/2]; 
 
 ## Problem Description
 
