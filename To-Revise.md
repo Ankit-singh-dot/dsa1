@@ -17,3 +17,4 @@ Check these off as you review them!
 - [ ] **Find Pivot Index** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Find%20Pivot%20Index)
 - [ ] **Backspace String Compare** (LeetCode - Easy) | [View Solution](./LeetCode/Easy/Backspace%20String%20Compare)
 - [ ] **Search in Rotated Sorted Array** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/Search%20in%20Rotated%20Sorted%20Array)
+- [ ] **Find Peak Element** (LeetCode - Medium) | [View Solution](./LeetCode/Medium/Find%20Peak%20Element)
