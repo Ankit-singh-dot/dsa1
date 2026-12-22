@@ -5,11 +5,10 @@
 | **Platform** | LeetCode |
 | **Difficulty** | Easy |
 | **Language** | cpp |
-| **Solved On** | December 16, 2026 |
-| **Tags** | Array, Two Pointers |
+| **Solved On** | December 23, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/move-zeroes/) |
 | **Runtime** | 0 ms |
-| **Memory** | 23.8 MB |
+| **Memory** | 23.9 MB |
 
 ## Problem Description
 
