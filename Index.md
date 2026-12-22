@@ -44,6 +44,7 @@ All solved problems organized by pattern/category.
 - [Find the Duplicate Number](./LeetCode/Medium/Find%20the%20Duplicate%20Number) - *Medium*
 
 ## Uncategorized
+- [Find All Numbers Disappeared in an Array](./LeetCode/Easy/Find%20All%20Numbers%20Disappeared%20in%20an%20Array) - *Easy*
 - [Single Number](./LeetCode/Easy/Single%20Number) - *Easy*
 - [Missing Number](./LeetCode/Easy/Missing%20Number) - *Easy*
 - [Find Peak Element](./LeetCode/Medium/Find%20Peak%20Element) - *Medium*
